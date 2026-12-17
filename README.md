@@ -1,6 +1,7 @@
 # CQ4OE: A benchmark for assessing the LLM-assisted ontology generation from competency questions
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20080309.svg)](https://doi.org/10.5281/zenodo.20080309)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20080309.svg)](https://doi.org/10.5281/zenodo.20080309) 
+[![Leaderboard](https://img.shields.io/badge/🏆-Leaderboard-gold?style=flat-square)](https://w3id.org/cq4oe/leaderboard)
 
 This repository contains a benchmark for assessing the performance of different LLM-based ontology generation methods from competency questions. The benchmark is built on six domain experts annotated ontologies that are exact mirroring the corresponding competency questions. 
 
